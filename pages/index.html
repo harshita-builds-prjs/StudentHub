@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="StudentHub - JavaScript-powered Student Management & Academic Analytics System.">
+    <title>StudentHub | Student Management System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body>
+    <header class="navbar" id="mainNavbar">
+        <div class="nav-container">
+            <a href="/" data-link class="logo" id="logoLink">
+                <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span class="logo-text">Student<span class="logo-accent">Hub</span></span>
+                <span class="version-tag">JS v3.0</span>
+            </a>
+
+            <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="/" data-link class="nav-link" data-route="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i><span>Dashboard</span>
+                </a>
+                <a href="/students" data-link class="nav-link" data-route="students">
+                    <i class="fa-solid fa-user-graduate"></i><span>Directory</span>
+                </a>
+                <a href="/analytics" data-link class="nav-link" data-route="analytics">
+                    <i class="fa-solid fa-chart-line"></i><span>Analytics Lab</span>
+                </a>
+                <a href="/about" data-link class="nav-link" data-route="about">
+                    <i class="fa-solid fa-circle-info"></i><span>System Aim</span>
+                </a>
+
+                <div class="nav-utilities">
+                    <button type="button" class="btn-nav-utility" id="cmdPaletteBtn" title="Quick Command Palette (Ctrl+K)">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span class="hide-sm">Search</span>
+                        <kbd>Ctrl+K</kbd>
+                    </button>
+                    <button type="button" class="btn-nav-icon" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="/students/add" data-link class="btn btn-primary btn-sm" id="navAddStudent">
+                        <i class="fa-solid fa-user-plus"></i><span>Register</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="flash-container" id="toastContainer" aria-live="polite"></div>
+
+    <main class="page-content" id="appRoot">
+        <div class="app-boot-loader">
+            <div class="spinner"></div>
+            <p>Initializing StudentHub JS Engine...</p>
+        </div>
+    </main>
+
+    <div id="modalRoot"></div>
+    <div id="paletteRoot"></div>
+
+    <footer class="site-footer" id="siteFooter">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <div class="footer-brand-inline">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <strong>StudentHub</strong>
+                    <span class="text-muted">&mdash; Student Management &amp; Academic Analytics System</span>
+                </div>
+                <div class="footer-bottom-links">
+                    <span class="status-indicator">
+                        <span class="status-dot"></span>
+                        <span id="footerApiStatus">REST API Synced</span>
+                    </span>
+                    <a href="/analytics" data-link>Analytics Lab</a>
+                    <a href="/about" data-link>API Playground</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/assets/js/app.js"></script>
+</body>
+
+</html>

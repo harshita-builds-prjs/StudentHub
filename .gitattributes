@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Ensure GitHub Linguist counts project JavaScript and CSS in assets/
+assets/** linguist-vendored=false linguist-generated=false
+*.js linguist-detectable=true
